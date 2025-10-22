@@ -1,0 +1,15 @@
+{
+    "21": "ftp",
+    "53": "domain",
+    "80": "http",
+    "88": "kerberos-sec",
+    "135": "msrpc",
+    "139": "netbios-ssn",
+    "389": "ldap",
+    "445": "microsoft-ds",
+    "464": "kpasswd5",
+    "593": "http-rpc-epmap",
+    "636": "ldapssl",
+    "3268": "globalcatLDAP",
+    "3269": "globalcatLDAPssl"
+}

@@ -1,0 +1,37 @@
+{
+    "smb_port_open": true,
+    "anonymous_login": {
+        "anonymous_login_allowed": false,
+        "output": "[Errno 2] No such file or directory: 'smbclient'"
+    },
+    "share_enumeration": [
+        "[Errno 2] No such file or directory: 'smbclient'"
+    ],
+    "host_enumeration": [],
+    "eternalblue_check": {
+        "output": [
+            "Nmap scan report for pezz.local (192.168.64.16)",
+            "Host is up (0.00097s latency).",
+            "",
+            "PORT    STATE SERVICE",
+            "445/tcp open  microsoft-ds",
+            "",
+            "Host script results:",
+            "| smb-vuln-ms17-010: ",
+            "|   VULNERABLE:",
+            "|   Remote Code Execution vulnerability in Microsoft SMBv1 servers (ms17-010)",
+            "|     State: VULNERABLE",
+            "|     IDs:  CVE:CVE-2017-0143",
+            "|     Risk factor: HIGH",
+            "|       A critical remote code execution vulnerability exists in Microsoft SMBv1",
+            "|        servers (ms17-010).",
+            "|           ",
+            "|     Disclosure date: 2017-03-14",
+            "|     References:",
+            "|       https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-0143",
+            "|       https://blogs.technet.microsoft.com/msrc/2017/05/12/customer-guidance-for-wannacrypt-attacks/",
+            "|_      https://technet.microsoft.com/en-us/library/security/ms17-010.aspx",
+            ""
+        ]
+    }
+}
